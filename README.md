@@ -1,58 +1,39 @@
-# Mahmoud Atia — Final Interactive Portfolio
+# Mahmoud Atia — AI Engineering Portfolio
 
-**Full name:** Mahmoud Mohamed Atia
+**Live website:** https://mahmoud-atia.vercel.app/
 
-## How to preview
+The interactive engineering portfolio of Mahmoud Mohamed Atia, an AI / ML Engineer working across applied machine learning, computer vision, LLM-powered automation, and software products.
 
-- **Full website:** Unzip `Mahmoud_Atia_AI_Portfolio.zip`, open `index.html`, and browse the four separate pages in `projects/`. The ZIP is the version recommended for publishing.
+## Featured case studies
 
-## How to put it online
+- [AI E-Commerce Operations](https://mahmoud-atia.vercel.app/projects/ai-ecommerce-ops.html) — review-first support automation integrating Gmail and Shopify order information. Includes decision traces, deterministic policy rules, and human approval. [Source repository](https://github.com/mahmodatia/ai-ecommerce-ops).
+- [Madari SaaS](https://mahmoud-atia.vercel.app/projects/madari-saas.html) — teacher-management SaaS for attendance, groups, payments, and reporting; source code private.
+- [Student Absenteeism Early Warning](https://mahmoud-atia.vercel.app/projects/student-early-warning.html) — classification models, batch predictions, risk-level dashboards and intervention tracking.
+- [Cosmetic Product Screening](https://mahmoud-atia.vercel.app/projects/cosmetic-screening.html) — image-classification prototype with Grad-CAM explainability. Reported held-out test-set results: 97.81% accuracy and 97.70% macro F1 on 137 images.
 
-Upload the **contents** of the website folder (not the containing folder) to static hosting such as Cloudflare Pages, Netlify, GitHub Pages, or your existing host. Set `index.html` as the entry point. No npm install, build pipeline, server, or API key is needed. Use HTTPS on the final domain.
+## Portfolio features
 
-## Included
+- Responsive landing page and four dedicated project case studies
+- Interactive engineering decision examples
+- E-commerce approval-flow **simulation** (no outbound service calls)
+- Keyboard navigation, reduced-motion support, SEO/share metadata
 
-- Responsive main site: interactive project topology, custom canvas animation, hover/pointer effects, scroll transitions, and keyboard quick navigator (press K).
-- Four independent, shareable technical case study pages, each with a conceptual architecture flow, source-based details, technical decisions, and evidence boundaries.
-- Interactive Engineering Decision Console: four evidence-grounded decisions.
-- Impact vs Engineering copy switch for project cards.
-- Interactive e-commerce approval-flow **simulation only**, no outbound service calls.
-- Real project screenshots supplied by the owner where available, plus user-supplied final model evaluation results.
-- PDF resume for AI Engineering.
-- Social sharing cover image and SEO metadata.
-- Responsive mobile navigation, reduced-motion support, keyboard-visible focus states.
+## Local preview
 
-## Accuracy / privacy
+Open `index.html` in a modern browser. This is a static site: no build step, backend service, or API key required.
 
-- **Madari:** launched educational SaaS using Node.js / Express / MariaDB; ~20 registered teachers, not claimed active. AI features are planned, not live. The documentation screenshot is labeled as such, not portrayed as a live-app screenshot.
-- **AI E-Commerce Ops:** independently built functional prototype with Gmail and Shopify tested, LLM integration supported but paid runtime inactive. Mock dashboard metrics are not represented as customer KPIs.
-- **Student absenteeism:** freelance client project with a public dataset, Railway trial deployment, and full source delivery. No verified deployment in a school.
-- **Cosmetic screening:** results from owner's presentation: 97.81% test accuracy and 97.70% macro F1 on 137 images. Screening prototype, not authenticity verification.
-- **No headshot included:** intentionally uses a typographic identity; a professional headshot can be integrated later without redesign.
-- Before publishing: verify that portfolio screenshots contain no client personal data, private store credentials, tokens, or confidential information. Recheck outgoing links. All names/claims are based on the information supplied by the owner.
+## Repository scope
 
-## Main file structure
+This repository contains **the portfolio website**, not the private client/project source code for every case study.
 
-```
-index.html
-styles.css
-app.js
-projects/
-  ai-ecommerce-ops.html
-  madari-saas.html
-  student-early-warning.html
-  cosmetic-screening.html
-assets/
-  ecommerce-dashboard.jpg
-  madari-repository-docs.jpg
-  student-ews.jpg
-  cosmetic-cv.jpg
-  cosmetic-metrics.jpg
-  sai-redesign.jpg
-  nexa-ui.jpg
-  og-cover.png
-  favicon.svg
-  Mahmoud_Atia_AI_Engineer_CV.pdf
-```
+### Evidence and privacy
 
-**No backend required.** Website is a static portfolio and does not store visitor data.
+- Madari has approximately 20 registered teachers as reported in the case study; not a verified active-user count. AI features are planned, not represented as live.
+- The e-commerce approval demo uses simulation data; its figures are not live customer KPIs, and the project does not autonomously send messages or issue refunds.
+- Student early warning was a freelance project with a public dataset and Railway trial deployment, not a verified production rollout to schools.
+- Cosmetic-screening results describe a limited held-out evaluation and are not an authenticity guarantee.
+- Review all assets and client permissions before reuse.
+
+## Contact
+
+[Portfolio](https://mahmoud-atia.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mahmoud-m-attia-920a37257/) · [GitHub](https://github.com/mahmodatia) · [Email](mailto:mahmodatia108@gmail.com)
